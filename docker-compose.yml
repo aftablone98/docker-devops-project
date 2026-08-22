@@ -2,6 +2,12 @@ services:
   app:
     build: .
     container_name: docker-devops-app
+    restart: unless-stopped
+
+    security_opt:
+      - no-new-privileges:true
+
+
     ports:
       - "8000:8000"
     volumes:
@@ -16,3 +22,9 @@ services:
       timeout: 10s
       retries: 3
       start_period: 5s
+
+    deploy:
+      resources:
+        limits:
+          cpus: "0.50"
+          memory: 256M
