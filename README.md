@@ -1,5 +1,16 @@
 # 🐳 Docker DevOps Project
 
+
+[![Docker CI](https://github.com/aftablone98/docker-devops-project/actions/workflows/docker-ci.yml/badge.svg)](https://github.com/aftablone98/docker-devops-project/actions/workflows/docker-ci.yml)
+[![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
+[![Docker Compose](https://img.shields.io/badge/Docker%20Compose-Orchestration-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![GitHub Actions](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=github-actions&logoColor=white)](https://github.com/features/actions)
+[![Trivy](https://img.shields.io/badge/Security-Trivy-1904DA?logo=aquasec&logoColor=white)](https://trivy.dev/)
+
+
+
+
 A hands-on Docker DevOps project demonstrating how to containerize a Python application, run it with Docker Compose, manage persistent data, implement container health checks and security controls, and automate build and testing using GitHub Actions.
 
 The project also integrates **Trivy vulnerability scanning** to identify security issues in the Docker image.
