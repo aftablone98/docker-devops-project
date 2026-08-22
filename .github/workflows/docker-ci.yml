@@ -28,8 +28,6 @@ jobs:
           ignore-unfixed: true
           severity: HIGH,CRITICAL
 
-
-
       - name: Start Docker container
         run: |
           docker run -d \
